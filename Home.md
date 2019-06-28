@@ -1,4 +1,4 @@
-Welcome to the dgc-woocommerce-api wiki!
+# Welcome to the dgc-woocommerce-api wiki!
 {"endpoints":[
 {"path":"/authorization","method":"POST","restricted":false},
 {"path":"/makePrivateKey","method":"POST","restricted":false},
